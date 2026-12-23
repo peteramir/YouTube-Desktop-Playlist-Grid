@@ -23,30 +23,52 @@ After
 
 ## Installation
 
-Choose one of the following options. Once installed, refresh any open YouTube tabs and open a playlist page such as Watch Later.
+Choose **one** option, then refresh any open YouTube tabs. Both versions give you the same look.
 
 ### Option 1 · Userscript (recommended)
 
-1. Install a userscript manager such as Tampermonkey.
-2. Find YouTube Desktop Playlist Grid on Greasy Fork and open the entry by masterme.
-3. Click Install this script and confirm the installation in your userscript manager.
-Keep automatic updates enabled in your userscript manager to receive fixes when YouTube changes its layout.
+[**Install the userscript from Greasy Fork**](https://update.greasyfork.org/scripts/612546/YouTube%20Desktop%20Playlist%20Grid.user.js)
+
+You'll need a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/). Open the link above and confirm the installation.
+
+**Automatic updates** let you receive fixes when YouTube changes its layout. Make sure your userscript manager is set to check for and install updates automatically.
 
 ### Option 2 · Chrome extension (Manifest V3)
 
-The extension uses only CSS and runs no background scripts.
-1. Open Releases and download the extension ZIP from Assets.
-2. Extract the ZIP to a folder you can keep on your computer.
-3. Open chrome://extensions in Chrome or brave://extensions in Brave.
-4. Enable Developer mode and click Load unpacked.
-5. Select the folder containing manifest.json and playlist.css.
-To update the extension, replace both files in that folder with the latest release, click Reload on the extension card, and refresh YouTube.
+[**Download the extension and view installation instructions**](https://github.com/peteramir/YouTube-Desktop-Playlist-Grid/releases/tag/Release)
 
-📺 Watch YouTube on a Samsung TV?
-Playlist Grid is designed for YouTube’s desktop playlist pages. The playlist panel beside a playing video and YouTube’s TV interface keep their original layouts.
-For Samsung TVs, check out my TizenTube fork. I tested it on Tizen 4.0. It includes one-tap seeking, playback recovery after an accidental exit, and word-by-word subtitles.
+Choose this version if you prefer to skip the userscript manager. The extension uses only CSS and runs no background scripts.
 
-⚠️ Disclaimer
-This is an independent, open-source project. Google and YouTube have no affiliation with it and do not endorse it. All trademarks belong to their respective owners.
-License
-Released under the MIT License.
+**Manual updates are required.** If the logo stops appearing after a YouTube redesign, check the release page for a newer version.
+
+## 📺 Watch YouTube on a Samsung TV?
+
+The Premium logo option started in [**My TizenTube fork for Samsung TVs**](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0). I liked it enough to bring it to desktop.
+
+On the TV, you can also watch videos without ads and use your remote to skip 10 seconds with a single press, pick up where you left off after an accidental exit, and follow English captions word by word.
+
+I tested the TV project on **Samsung Tizen 4.0**. It works with YouTube’s TV interface (Leanback), which the desktop versions above don’t cover.
+
+[**Explore the TV features and installation guide →**](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0)
+
+## My other repos
+
+- [An alternative Youtube app for Samsung TVs Ad-free](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0)
+
+- [YouTube Desktop Original Video Titles](https://github.com/peteramir/YouTube-Desktop-Original-Video-Titles)
+
+- [YouTube Desktop Word by Word Subtitles](https://github.com/peteramir/YouTube-Desktop-Word-by-Word-Subtitles)
+
+- [Youtube Desktop Premium Logo](https://github.com/peteramir/YouTube-Desktop-Premium-Logo)
+
+## ⚠️ Disclaimer
+
+This unofficial, open-source project is independent of Google and YouTube. Neither company sponsors or endorses it.
+
+This project changes only the appearance of the YouTube header. It does not unlock any YouTube Premium features.
+
+All trademarks and logos belong to their respective owners.
+
+## License
+
+The original source code is licensed under the [MIT License](https://opensource.org/license/mit).
